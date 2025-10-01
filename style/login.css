@@ -1,0 +1,65 @@
+body{
+    background-image: url(../assets/fundo-login.jpg);
+    background-size: cover;
+    font-family: Arial;
+}
+label{
+    color: white;
+    font-weight: bolder;
+    text-shadow: 0px 0px 5px black;
+}
+.container{
+    background-color: rgba(192, 192, 192, 0.514);
+    border-radius: 20px;
+    width: 500px;
+    margin: auto;
+}
+form{
+    text-align: center;
+}
+input{
+    padding: 10px;
+    border-radius: 15px;
+    width: 70%;
+}
+#btn-entrar{
+    background-color: red;
+    border: 1px solid red;
+    color: white;
+    font-weight: bolder;
+    font-size: 1.2rem;
+    height: 40px;
+    width: 70%;
+    border-radius: 15px;
+    box-shadow: 0px 0px 5px black;
+}
+#btn-entrar:hover{
+    cursor: pointer;
+}
+#btn-reset{
+    background-color: black;
+    border: 1px solid black;
+    color: white;
+    border-radius: 10px;
+    height: 40px;
+    width: 15%;
+}
+#btn-reset:hover{
+    cursor: pointer;
+}
+#bk-logo{
+    width: 130px;
+    display: flex;
+    margin: auto;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+a:hover{
+    color: black;
+}
+ul{
+    color: white;
+    text-align: left;
+}
